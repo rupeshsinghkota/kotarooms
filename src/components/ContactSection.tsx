@@ -1,6 +1,6 @@
 'use client';
 
-import { Phone, MessageCircle, CalendarCheck, ShieldCheck } from 'lucide-react';
+import { MessageCircle, CalendarCheck, ShieldCheck } from 'lucide-react';
 import BookingModal from './BookingModal';
 import { useState } from 'react';
 
@@ -51,21 +51,16 @@ export default function ContactSection({ propertyTitle, propertyId, contactNumbe
                 >
                     <CalendarCheck className="h-4 w-4" /> Book a Visit
                 </button>
-
-                <div className="grid grid-cols-2 gap-3">
-                    <a
-                        href={`tel:+91${contactNumber}`}
-                        className="flex items-center justify-center gap-2 w-full py-3 rounded-xl border border-primary text-primary font-bold hover:bg-primary/5 transition-colors"
-                    >
-                        <Phone className="h-4 w-4" /> Call
-                    </a>
+                {/* WhatsApp Button */}
+                <div className="space-y-3">
                     <a
                         href={`https://wa.me/91${contactNumber}?text=${encodeURIComponent(`Hi, I'm interested in "${propertyTitle}" (Ref: KR-${propertyId}). Is it available?`)}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-green-600 text-white font-bold hover:bg-green-700 transition-colors"
+                        className="w-full flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white py-4 rounded-xl font-bold shadow-lg shadow-green-600/20 transition-all transform hover:scale-[1.02] active:scale-95"
                     >
-                        <MessageCircle className="h-4 w-4" /> WhatsApp
+                        <MessageCircle className="h-5 w-5" />
+                        Chat on WhatsApp
                     </a>
                 </div>
             </div>

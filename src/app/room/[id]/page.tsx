@@ -119,7 +119,14 @@ export default async function RoomDetailPage({ params }: { params: Promise<{ id:
                     />
                 </div>
             </div>
-            <BottomActionBar price={property.price} contactNumber={property.contactNumber} />
+
+            {/* Mobile Bottom Action Bar */}
+            <BottomActionBar
+                price={property.price}
+                contactNumber={property.contactNumber}
+                propertyTitle={property.title}
+                propertyId={property.id}
+            />
         </div>
     );
 }
